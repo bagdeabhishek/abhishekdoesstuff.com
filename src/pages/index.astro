@@ -1,5 +1,6 @@
 ---
 import SiteLayout from "../layouts/SiteLayout.astro";
+import editorialStyles from "../styles/home-editorial.css?url";
 
 const schema = {
   "@context": "https://schema.org",
@@ -128,9 +129,10 @@ const schema = {
   description="Abhishek Bagade builds practical GenAI tools, CAD experiments, electronics, 3D-printed objects, and self-hosted systems in Bengaluru."
   canonicalPath="/"
   bodyClass="workbench" home={true}
+  styles={[editorialStyles]}
   schema={schema}
   socialTitle="Abhishek Does Stuff — GenAI, CAD &amp; Homelab Builds"
-  socialDescription="Practical tools, useful files, honest failures, and the workbench notes that survive after something finally works."
+  socialDescription="Software, electronics, 3D printing and homelab projects by Abhishek Bagade."
   socialImageAlt="Abhishek Does Stuff project workbench"
   twitterTitle="Abhishek Does Stuff — GenAI, CAD &amp; Homelab Builds"
   twitterDescription="Practical ML, CAD, electronics, 3D-printing, and homelab projects from Bengaluru."
@@ -144,102 +146,15 @@ const schema = {
 
 <main id="main-content">
       <section class="workshop-hero" id="top" aria-labelledby="hero-title">
-        <div class="hero-topline">
-          <span
-            ><i aria-hidden="true"></i> A personal collection of useful things
-            &amp; curious detours</span
-          ><span>Bengaluru, IN · 12.97° N</span>
-        </div>
-        <aside
-          class="workshop-lab hero-lab"
-          data-status="loading"
-          id="lab"
-          aria-labelledby="lab-title"
-        >
-          <div class="lab-intro">
-            <span class="lab-icon" aria-hidden="true">▤</span>
-            <div>
-              <p class="workshop-kicker">
-                <span class="lab-indicator" aria-hidden="true"></span
-                ><span id="metric-connection">Checking live vitals…</span>
-              </p>
-              <h2 id="lab-title">Served from my homelab.</h2>
-              <p>Lenovo M900 Tiny · Bengaluru</p>
-            </div>
-          </div>
-          <dl class="lab-readings">
-            <div>
-              <dt>Host</dt>
-              <dd id="metric-host">m900-tiny</dd>
-            </div>
-            <div>
-              <dt>Uptime</dt>
-              <dd id="metric-uptime">Checking…</dd>
-            </div>
-            <div>
-              <dt>Load</dt>
-              <dd id="metric-load">—</dd>
-            </div>
-            <div>
-              <dt>CPU</dt>
-              <dd id="metric-temp">—</dd>
-            </div>
-            <div>
-              <dt>RAM</dt>
-              <dd>
-                <b id="metric-ram">—</b
-                ><span class="bar" aria-hidden="true"
-                  ><span id="metric-ram-bar"></span
-                ></span>
-              </dd>
-            </div>
-            <div>
-              <dt>Disk</dt>
-              <dd>
-                <b id="metric-disk">—</b
-                ><span class="bar" aria-hidden="true"
-                  ><span id="metric-disk-bar"></span
-                ></span>
-              </dd>
-            </div>
-          </dl>
-          <p id="metric-updated" class="last-seen" aria-live="polite">
-            Connecting to the machine serving this page.
-          </p>
-        </aside>
         <div class="hero-layout">
           <div class="workshop-intro">
-            <p class="workshop-kicker">Engineer by day. Maker by default.</p>
-            <h1 id="hero-title">
-              Abhishek<br />does <em>stuff.</em
-              ><svg
-                class="title-asterisk"
-                viewBox="0 0 64 64"
-                aria-hidden="true"
-              >
-                <path
-                  d="M32 3v58M3 32h58M11.5 11.5l41 41M11.5 52.5l41-41"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="5"
-                />
-              </svg>
-            </h1>
-            <p class="intro-copy">
-              Code, circuits, and the occasional bike hack.<br />I build things
-              to see what happens. The useful bits,<br class="desktop-break" />
-              reusable files, and honest failures live here.
-            </p>
+            <h1 id="hero-title">Abhishek<br />does <em>stuff.</em></h1>
+            <p class="intro-copy">I’m Abhishek Bagade, an ML engineer in Bengaluru. Outside work I build software, repair electronics, 3D-print things and run a homelab. I share my projects and the files I can make public here.</p>
             <a class="workshop-button" href="#builds"
-              >Take a look around <span aria-hidden="true">↘</span></a
+              >Browse projects <span aria-hidden="true">↘</span></a
             >
-            <span class="hero-handnote">Always a work in progress.</span>
           </div>
           <figure class="workbench-figure">
-            <div class="figure-heading">
-              <span>FIG. 01</span><span>An after-hours state of mind</span
-              ><span aria-hidden="true">+</span>
-            </div>
             <div class="hero-illustration">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -771,20 +686,65 @@ const schema = {
                 </g>
               </svg>
             </div>
-            <figcaption>
-              <span>Some assembly required.</span
-              ><span>Curiosity → prototypes → repeat</span>
-            </figcaption>
           </figure>
         </div>
-        <div class="hero-bottomline">
-          <span
-            >ML platforms by day. CAD, circuits &amp; self-hosting after
-            hours.</span
-          ><a href="#field-notes"
-            >Scroll to explore <span aria-hidden="true">↓</span></a
-          >
-        </div>
+        <aside
+          class="workshop-lab hero-lab"
+          data-status="loading"
+          id="lab"
+          aria-labelledby="lab-title"
+        >
+          <div class="lab-intro">
+            <span class="lab-icon" aria-hidden="true">▤</span>
+            <div>
+              <p class="workshop-kicker">
+                <span class="lab-indicator" aria-hidden="true"></span
+                ><span id="metric-connection">Checking status…</span>
+              </p>
+              <h2 id="lab-title">Homelab status</h2>
+              <p>Lenovo M900 Tiny · Bengaluru</p>
+            </div>
+          </div>
+          <dl class="lab-readings">
+            <div>
+              <dt>Host</dt>
+              <dd id="metric-host">m900-tiny</dd>
+            </div>
+            <div>
+              <dt>Uptime</dt>
+              <dd id="metric-uptime">Checking…</dd>
+            </div>
+            <div>
+              <dt>Load</dt>
+              <dd id="metric-load">—</dd>
+            </div>
+            <div>
+              <dt>CPU</dt>
+              <dd id="metric-temp">—</dd>
+            </div>
+            <div>
+              <dt>RAM</dt>
+              <dd>
+                <b id="metric-ram">—</b
+                ><span class="bar" aria-hidden="true"
+                  ><span id="metric-ram-bar"></span
+                ></span>
+              </dd>
+            </div>
+            <div>
+              <dt>Disk</dt>
+              <dd>
+                <b id="metric-disk">—</b
+                ><span class="bar" aria-hidden="true"
+                  ><span id="metric-disk-bar"></span
+                ></span>
+              </dd>
+            </div>
+          </dl>
+          <p id="metric-updated" class="last-seen" aria-live="polite">
+            Connecting to the machine serving this page.
+          </p>
+        </aside>
       </section>
 
       <section
@@ -794,29 +754,22 @@ const schema = {
       >
         <div class="workshop-section-heading">
           <div>
-            <p class="workshop-kicker">01 / Things I’ve put into the world</p>
-            <h2 id="builds-title">On the workbench<span>.</span></h2>
+            <h2 id="builds-title">Projects</h2>
           </div>
-          <p>
-            A few things that made it past<br />“wouldn’t it be interesting if…”
-          </p>
         </div>
         <nav class="project-shortcuts" aria-label="Jump to a project">
-          <a href="#coastgen"><span>01</span> CoastGen</a
-          ><a href="#reppilot"><span>02</span> RepPilot</a
-          ><a href="#debabufy"><span>03</span> DeBabufy</a
-          ><a href="#stock-picker"><span>04</span> Stock picker</a
-          ><a href="#tax-return"><span>05</span> Tax returns</a
-          ><a href="#movie-llms"><span>06</span> Movie LLMs</a>
+          <a href="#coastgen">CoastGen</a
+          ><a href="#reppilot">RepPilot</a
+          ><a href="#debabufy">DeBabufy</a
+          ><a href="#stock-picker">Stock picker</a
+          ><a href="#tax-return">Tax returns</a
+          ><a href="#movie-llms">Movie LLMs</a>
         </nav>
         <article class="featured-build coastgen-build" id="coastgen">
           <div
             class="coaster-visual"
             aria-label="Illustration of a photograph becoming a layered, 3D-printable coaster"
           >
-            <div class="specimen-top">
-              <span>CG—001 / FORM STUDY</span><span>PHOTO → OBJECT</span>
-            </div>
             <svg
               class="coaster-drawing"
               viewBox="0 0 600 380"
@@ -886,82 +839,44 @@ const schema = {
                 <path d="m497 107 5-10 5 10-5 10z" />
               </g>
             </svg>
-            <div class="specimen-bottom">
-              <span>From pixels to print layers.</span
-              ><span>OUTPUT / STL ↗</span>
-            </div>
           </div>
           <div class="featured-copy">
             <div class="project-meta">
-              <span class="project-id">BUILD 001</span
-              ><span class="project-state"
+              <span class="project-state"
                 ><i aria-hidden="true"></i> Live project</span
               >
             </div>
             <div>
               <p class="project-category">GenAI / CAD / 3D printing</p>
               <h3>CoastGen</h3>
-              <p>
-                A photograph.<br />A little geometry.<br /><em
-                  >A very personal coaster.</em
-                >
-              </p>
+
             </div>
             <p class="project-description">
-              Turn a photo into a 3D-printable coaster. The real challenge:
-              making geometry that survives the slicer, not just a nice-looking
-              preview.
+              CoastGen turns a photograph into a 3D-printable coaster and exports geometry for slicing.
             </p>
             <a
               class="project-action"
               href="https://coastgen.abhishekdoesstuff.com/"
-              >Give it a photograph <span aria-hidden="true">↗</span></a
+              >Open CoastGen <span aria-hidden="true">↗</span></a
             >
           </div>
         </article>
         <div class="project-pair">
           <article class="journal-project reppilot-build" id="reppilot">
             <div class="project-meta">
-              <span class="project-id">BUILD 002</span
-              ><span class="project-state"
+              <span class="project-state"
                 ><i aria-hidden="true"></i> Live project</span
-              >
-            </div>
-            <div class="workout-ledger" aria-hidden="true">
-              <div class="ledger-top">
-                <span>THE WORKOUT LOG</span><span>LOCAL FIRST ↗</span>
-              </div>
-              <div class="ledger-rule">
-                <span>SET</span><span>WEIGHT</span><span>REPS</span
-                ><span>DONE</span>
-              </div>
-              <div class="ledger-entry">
-                <span>01</span><strong>60<small>kg</small></strong
-                ><strong>12</strong><span class="set-check">✓</span>
-              </div>
-              <div class="ledger-entry">
-                <span>02</span><strong>65<small>kg</small></strong
-                ><strong>10</strong><span class="set-check">✓</span>
-              </div>
-              <div class="ledger-entry">
-                <span>03</span><strong>70<small>kg</small></strong
-                ><strong>08</strong><span class="set-pending">↗</span>
-              </div>
-              <span class="visual-caption"
-                >Illustrative session · Your data stays yours.</span
               >
             </div>
             <div class="journal-project-copy">
               <p class="project-category">React / PWA / IndexedDB</p>
               <h3>RepPilot</h3>
               <p>
-                For the phone in your hand between sets. Import a workout plan,
-                log the effort, time your rest. Works offline. Keeps your
-                history on-device.
+                RepPilot imports workout plans, logs sets and times rests. It works offline and stores your training history on your device.
               </p>
               <div class="project-links">
                 <a href="https://reppilot.abhishekdoesstuff.com/"
-                  >Log your next session ↗</a
+                  >Open RepPilot ↗</a
                 ><a href="https://github.com/bagdeabhishek/FitnessTracker"
                   >Source ↗</a
                 >
@@ -970,30 +885,16 @@ const schema = {
           </article>
           <article class="journal-project debabufy-build" id="debabufy">
             <div class="project-meta">
-              <span class="project-id">BUILD 003</span
-              ><span class="project-state alpha">Open source alpha</span>
-            </div>
-            <div class="paperwork-visual" aria-hidden="true">
-              <div class="paper-sheet back-sheet"></div>
-              <div class="paper-sheet front-sheet">
-                <span class="paper-form">FORM / LESS OF THIS</span>
-                <div class="form-lines"><i></i><i></i><i></i></div>
-                <strong>APPROVED<br />BY YOU.</strong
-                ><span class="paper-foot">LOCAL · REVIEWABLE · YOUR CALL</span>
-              </div>
-              <div class="red-tape">REPEAT. REPEAT. REPEAT.</div>
-              <span class="tape-cut">↗</span>
+              <span class="project-state alpha">Open source alpha</span>
             </div>
             <div class="journal-project-copy">
               <p class="project-category">Desktop / Playwright / Local first</p>
               <h3>DeBabufy</h3>
               <p>
-                Your paperwork. Less babu. More done. A desktop tool for
-                repetitive government portals, with login, review, submission,
-                and payment kept in your hands.
+                DeBabufy automates repetitive tasks on Indian government portals. You handle login, review, submission and payment.
               </p>
               <div class="project-links">
-                <a href="/debabufy/">Meet DeBabufy ↗</a
+                <a href="/debabufy/">Project details ↗</a
                 ><a
                   href="https://github.com/bagdeabhishek/debabufy/releases/latest"
                   >Download ↗</a
@@ -1006,28 +907,8 @@ const schema = {
         <article class="failed-build" id="stock-picker">
           <div class="failed-chart">
             <div class="project-meta">
-              <span class="project-id">BUILD 004</span
-              ><span class="result-stamp">NEGATIVE RESULT</span>
+              <span class="result-stamp">NEGATIVE RESULT</span>
             </div>
-            <svg viewBox="0 0 450 155" aria-hidden="true">
-              <g
-                fill="none"
-                stroke="currentColor"
-                stroke-width=".7"
-                opacity=".25"
-              >
-                <path
-                  d="M0 25h450M0 65h450M0 105h450M0 145h450M50 0v155M150 0v155M250 0v155M350 0v155"
-                />
-              </g>
-              <path
-                d="m0 30 28 8 22-16 30 24 25-10 30 22 20-7 27 31 25-14 22 13 25-7 26 26 26-14 27 27 25-9 27 27 25 2 25 8"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2.5"
-              />
-              <circle cx="435" cy="141" r="4" fill="currentColor" />
-            </svg>
             <div class="backtest-results">
               <div>
                 <strong>−9.12%</strong><span>Fixed top-1 strategy</span>
@@ -1035,17 +916,15 @@ const schema = {
               <div><strong>+3.36%*</strong><span>First-hour filter</span></div>
             </div>
             <p>
-              Illustrative curve. *Six gross trades; one winner supplied almost
+              *Six gross trades; one winner supplied almost
               all profit.
             </p>
           </div>
           <div class="failed-copy">
             <p class="project-category">AI / NSE / Backtesting</p>
-            <h3>Sometimes the result<br />is “this doesn’t work.”</h3>
+            <h3>Stock-picker backtest</h3>
             <p>
-              I turned a Telegram contributor’s stock-picking heuristics into a
-              scanner, replayed them historically, and published what happened
-              when the main thesis failed.
+              I tested a Telegram contributor’s stock-picking rules against historical data. The fixed top-1 strategy lost 9.12%.
             </p>
             <a class="project-action" href="/notes/stock-picker-experiment.html"
               >Read the stock-picker experiment
@@ -1055,15 +934,14 @@ const schema = {
         </article>
         <div class="project-index">
           <article class="index-project" id="tax-return">
-            <span class="project-id">005</span>
+            
             <div>
               <p class="project-category">
                 Codex skill / Indian tax / MIT licensed
               </p>
               <h3>Prepare India Tax Return</h3>
               <p>
-                Evidence first. Reconciliation, foreign income, Schedule FA,
-                Form 67, and filing guidance—without the guesswork.
+                A Codex skill for Indian tax returns, covering document reconciliation, foreign income, Schedule FA, Form 67 and filing guidance.
               </p>
               <div class="index-secondary">
                 <a href="https://x.com/abizekbagde/status/2082437919734960539"
@@ -1081,13 +959,12 @@ const schema = {
             >
           </article>
           <article class="index-project" id="movie-llms">
-            <span class="project-id">006</span>
+            
             <div>
               <p class="project-category">LLMs / Hindi / Diarization</p>
-              <h3>A familiar character. A capable model?</h3>
+              <h3>Bollywood character LLMs</h3>
               <p>
-                Three corpus-derived movie character renderers. An experiment in
-                where the illusion holds, and where it breaks.
+                I tested three movie-character renderers built from dialogue corpora to see how well they reproduce the characters.
               </p>
               <div class="index-secondary">
                 <a
@@ -1121,18 +998,13 @@ const schema = {
           /><span>Psittacula krameri / Rose-ringed parakeet</span>
         </div>
         <div class="listening-copy">
-          <p class="workshop-kicker">
-            <span class="listening-dot" aria-hidden="true"></span> Meanwhile,
-            outside the window
-          </p>
-          <h2 id="listening-title">The world has<br />its own soundtrack.</h2>
+          <p class="workshop-kicker">BirdNET</p>
+          <h2 id="listening-title">Birds heard around my home</h2>
           <p>
-            A microphone at home. BirdNET listening in. Three centuries of
-            natural history illustrations, arranged into a live orrery of
-            Bengaluru’s bird calls.
+            A microphone at home feeds BirdNET, which identifies bird calls. The live page displays detections alongside historical bird illustrations.
           </p>
           <a class="project-action" href="/birds/"
-            >Step into the Listening Orrery <span aria-hidden="true">↗</span></a
+            >See live bird detections <span aria-hidden="true">↗</span></a
           >
           <p class="plate-credit">
             <a
@@ -1150,11 +1022,10 @@ const schema = {
       >
         <div class="workshop-section-heading">
           <div>
-            <p class="workshop-kicker">02 / Away from the keyboard. Mostly.</p>
-            <h2 id="notes-title">Made, fixed, figured out<span>.</span></h2>
+            <h2 id="notes-title">Builds and repairs</h2>
           </div>
           <a class="section-text-link" href="https://abagade.com/"
-            >All the stories ↗</a
+            >More on abagade.com ↗</a
           >
         </div>
         <div class="field-note-grid">
@@ -1169,9 +1040,9 @@ const schema = {
               /><span aria-hidden="true">↗</span>
             </div>
             <div class="note-caption">
-              <span>01 / Electronics</span>
-              <h3>A little more atmosphere.</h3>
-              <p>DIY monitor Ambilight · Arduino / WS2812 / Hyperion</p>
+              <span>Electronics</span>
+              <h3>DIY monitor Ambilight</h3>
+              <p>Arduino / WS2812 / Hyperion</p>
             </div></a
           ><a class="field-note" href="https://abagade.com/jarrarium/"
             ><div class="note-photo">
@@ -1184,9 +1055,9 @@ const schema = {
               /><span aria-hidden="true">↗</span>
             </div>
             <div class="note-caption">
-              <span>02 / A slow experiment</span>
-              <h3>A small world in a jar.</h3>
-              <p>Jarrarium · Plants / patience / an IKEA carafe</p>
+              <span>Plants</span>
+              <h3>Jarrarium in an IKEA carafe</h3>
+              <p>A planted bottle ecosystem</p>
             </div></a
           ><a class="field-note" href="https://abagade.com/twitterAnalysis/"
             ><div class="note-photo network-photo">
@@ -1199,9 +1070,9 @@ const schema = {
               /><span aria-hidden="true">↗</span>
             </div>
             <div class="note-caption">
-              <span>03 / Data</span>
-              <h3>Connecting 50 million dots.</h3>
-              <p>Political Twitter network · Spark / Gephi</p>
+              <span>Data</span>
+              <h3>Mapping Indian political Twitter</h3>
+              <p>50 million data points · Spark / Gephi</p>
             </div></a
           ><a class="field-note" href="https://abagade.com/edifier_r1280t/"
             ><div class="note-photo">
@@ -1214,19 +1085,18 @@ const schema = {
               /><span aria-hidden="true">↗</span>
             </div>
             <div class="note-caption">
-              <span>04 / Repair log</span>
-              <h3>Still has a few good years.</h3>
-              <p>Edifier R1280T · Diagnosis / soldering / repair</p>
+              <span>Repair</span>
+              <h3>Repairing Edifier R1280T speakers</h3>
+              <p>Diagnosis / soldering / repair</p>
             </div></a
           >
         </div>
         <aside class="instagram-note" aria-labelledby="instagram-title">
           <div class="instagram-glyph" aria-hidden="true"><span></span></div>
           <div>
-            <p class="workshop-kicker">More from the workbench</p>
-            <h3 id="instagram-title">The things between the projects.</h3>
+            <h3 id="instagram-title">Videos on Instagram</h3>
             <p>
-              3D prints, electronics, bike hacks, and the making along the way.
+              Short videos of my 3D prints, electronics projects and bike modifications.
             </p>
           </div>
           <a href="https://www.instagram.com/abhishek_does_stuff/"
@@ -1237,7 +1107,7 @@ const schema = {
           <a
             href="https://www.instagram.com/abhishek_does_stuff/reel/DF-HW5vvk1A/"
             ><span class="workshop-kicker">3D printing / Motorcycle</span>
-            <h3>My Interceptor, in miniature.</h3>
+            <h3>3D-printing my Interceptor 650</h3>
             <p>
               A printed, sanded, and painted model of my own Royal Enfield
               Interceptor 650.
@@ -1249,7 +1119,7 @@ const schema = {
           <a
             href="https://www.instagram.com/abhishek_does_stuff/reel/DHlPxgmv7bO/"
             ><span class="workshop-kicker">BlenderGIS / Terrain</span>
-            <h3>A trek I can hold in my hand.</h3>
+            <h3>3D-printing Kedarkantha terrain</h3>
             <p>
               Kedarkantha terrain data, turned into a 3D print and finished with
               hand-painted details.
@@ -1261,7 +1131,7 @@ const schema = {
           <a
             href="https://www.instagram.com/abhishek_does_stuff/reel/DcrLf_Hsi3Z/"
             ><span class="workshop-kicker">Repair / Useful prints</span>
-            <h3>A less wobbly printer shelf.</h3>
+            <h3>Reinforcing my printer shelf</h3>
             <p>
               3D-printed corner braces and a few screws to steady an IKEA BROR
               shelf.
@@ -1279,11 +1149,9 @@ const schema = {
         aria-labelledby="writing-title"
       >
         <div>
-          <p class="workshop-kicker">03 / Open tabs, written down</p>
-          <h2 id="writing-title">Down the<br /><em>rabbit hole.</em></h2>
+          <h2 id="writing-title">Research notes</h2>
           <p>
-            Research notes, half-answered questions,<br />and things I wanted to
-            understand better.
+            Notes on technical questions I’ve been researching.
           </p>
           <a href="/musings/">Browse all Musings ↗</a>
         </div>
@@ -1300,7 +1168,7 @@ const schema = {
           ><a
             href="/musings/delegating-tasks-to-smaller-models-without-losing-quality/"
             ><span>Machine learning</span>
-            <h3>Smaller models. The same quality?</h3>
+            <h3>Delegating tasks to smaller models</h3>
             <b aria-hidden="true">↗</b></a
           >
         </div>
