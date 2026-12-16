@@ -8,7 +8,7 @@ This is Abhishek Bagade's personal showcase for builds, repairs, GenAI experimen
 
 The stack is Astro + TypeScript for static pages and Markdown content collections, with a small Node HTTP server for production files, homelab telemetry, BirdNET, server-sent events, and analytics. Reuse the existing structure before adding a library or a new framework.
 
-Before editing, read this file, inspect `git status --short`, and open the closest existing page and its styles. More detailed page and API instructions live in [.codex/skills/abhishekdoesstuff-page/SKILL.md](.codex/skills/abhishekdoesstuff-page/SKILL.md).
+Before editing, read this file, inspect `git status --short`, and open the closest existing page and its styles. For public-facing copy, labels, navigation and visual design, also apply the [deslopify skill](.codex/skills/deslopify/SKILL.md). More detailed page and API instructions live in [.codex/skills/abhishekdoesstuff-page/SKILL.md](.codex/skills/abhishekdoesstuff-page/SKILL.md).
 
 ## Choose where the change belongs
 

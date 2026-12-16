@@ -1,0 +1,78 @@
+/* Homepage-only editorial cleanup; keep the existing shared identity. */
+.workbench .hero-layout {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  gap: clamp(24px, 5vw, 64px);
+  padding-block: 40px 32px;
+}
+.workbench .workshop-intro h1 {
+  font-size: clamp(42px, 6.4vw, 88px);
+  letter-spacing: -.065em;
+  margin: 0 0 20px;
+  text-wrap: wrap;
+}
+.workbench .intro-copy { max-width: 52ch; font-size: 16px; line-height: 1.65; }
+.workbench .workbench-figure { width: 100%; max-width: 430px; justify-self: end; }
+.workbench .hero-illustration { min-height: 0; aspect-ratio: auto; }
+.workbench .hero-lab {
+  background: transparent;
+  border: 0;
+  border-block: 1px solid var(--rule);
+  margin-top: 0;
+  padding: 18px 0 12px;
+}
+.workbench .hero-lab .lab-icon { display: none; }
+.workbench .hero-lab .lab-intro h2 { font-size: 18px; }
+.workbench .hero-lab .lab-readings dt,
+.workbench .hero-lab .last-seen { font-size: 11px; }
+.workbench .workshop-builds,
+.workbench .workshop-notes { padding-top: 56px; }
+.workbench .workshop-section-heading { margin-bottom: 20px; }
+.workbench .workshop-section-heading h2 { margin: 0; font-size: clamp(26px, 3vw, 36px); }
+.workbench .project-shortcuts { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 8px 22px; padding: 8px 0; }
+.workbench .project-shortcuts a:nth-child(n) { border: 0; min-height: 36px; justify-content: flex-start; padding: 5px 0; font-size: 14px; white-space: normal; }
+.workbench .featured-build { border: 0; border-block: 1px solid var(--rule); }
+.workbench .coaster-visual { padding: 18px; justify-content: center; }
+.workbench .featured-copy { padding: 24px; gap: 14px; justify-content: center; }
+.workbench .featured-copy > div:nth-child(2) { display: block; }
+.workbench .featured-copy h3,
+.workbench .journal-project-copy h3,
+.workbench .failed-copy h3,
+.workbench .index-project h3 { font-size: 26px; margin-bottom: 10px; }
+.workbench .project-category { font-size: 11px; }
+.workbench .project-meta { font-size: 11px; justify-content: flex-start; }
+.workbench .project-pair { margin-top: 28px; }
+.workbench .journal-project-copy { padding-top: 14px; }
+.workbench .project-links a:last-child { font-size: 13px; }
+.workbench .project-description { max-width: 52ch; }
+.workbench .failed-build { background: transparent; border-color: var(--rule); margin-top: 28px; padding: 24px 0; align-items: center; }
+.workbench .result-stamp { transform: none; font-size: 10px; }
+.workbench .failed-chart > p,
+.workbench .backtest-results span,
+.workbench .platform-note,
+.workbench .index-secondary { font-size: 11px; }
+.workbench .index-project { grid-template-columns: minmax(0, 1fr) auto; }
+.workbench .listening-feature { margin-top: 54px; padding: 28px; gap: 32px; }
+.workbench .listening-copy h2 { font-size: clamp(26px, 3vw, 36px); }
+.workbench .listening-copy > .plate-credit { font-size: 10px; }
+.workbench .field-note-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.workbench .field-note:nth-child(even) { padding-top: 0; }
+.workbench .field-note:nth-child(even) .note-photo { aspect-ratio: 1.55; }
+.workbench .note-caption > span { font-size: 11px; }
+.workbench .note-caption h3 { font-size: 23px; }
+.workbench .note-caption p { font-size: 13px; }
+.workbench .workshop-writing { margin-top: 54px; padding-block: 32px; }
+.workbench .workshop-writing h2 { font-size: 32px; margin-top: 0; }
+.workbench .footer-hello { font-size: 25px; gap: 12px; }
+@media (max-width: 760px) {
+  .workbench .hero-layout { grid-template-columns: minmax(0, 1fr); padding-block: 28px; gap: 20px; }
+  .workbench .workbench-figure { justify-self: center; max-width: 280px; }
+  .workbench .workshop-intro h1 { font-size: clamp(44px, 12vw, 72px); }
+  .workbench .hero-lab { row-gap: 14px; }
+  .workbench .featured-copy { padding: 20px 0; }
+  .workbench .field-note-grid { gap: 22px; }
+}
+@media (max-width: 500px) {
+  .workbench .field-note-grid { grid-template-columns: minmax(0, 1fr); }
+  .workbench .listening-feature { padding: 20px; }
+  .workbench .project-pair { gap: 24px; }
+}

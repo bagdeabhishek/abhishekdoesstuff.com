@@ -24,7 +24,7 @@ const sectionHref = (section: string) => home ? `#${section}` : `/#${section}`;
     />
   </a>
   <nav class="primary-links" aria-label="Primary navigation">
-    <a href={sectionHref("builds")} data-section-link={home ? "builds" : undefined}>Builds <span>06</span></a>
+    <a href={sectionHref("builds")} data-section-link={home ? "builds" : undefined}>Projects</a>
     <a href={sectionHref("field-notes")} data-section-link={home ? "field-notes" : undefined}>Field notes</a>
     <a href="/musings/" aria-current={musingsCurrent ? "page" : undefined}>Musings</a>
     <a href="/birds/" aria-current={birdsCurrent ? "page" : undefined}>Birds</a>
@@ -40,28 +40,28 @@ const sectionHref = (section: string) => home ? `#${section}` : `/#${section}`;
         <div class="directory-group">
           <p>{home ? "On this page" : "The workbench"}</p>
           <a href={home ? "#top" : "/"} data-section-link={home ? "top" : undefined}>
-            <span>The workbench</span><small>Start here</small>
+            <span>Home</span><small>Introduction</small>
           </a>
           <a href={sectionHref("builds")} data-section-link={home ? "builds" : undefined}>
-            <span>Selected builds</span><small>Six projects</small>
+            <span>Projects</span><small>Six projects</small>
           </a>
           <a href={sectionHref("field-notes")} data-section-link={home ? "field-notes" : undefined}>
-            <span>Field notes</span><small>Made &amp; repaired</small>
+            <span>Builds and repairs</span><small>Project write-ups</small>
           </a>
           <a href={sectionHref("writing")} data-section-link={home ? "writing" : undefined}>
             <span>Research notes</span><small>Open questions</small>
           </a>
           <a href={sectionHref("lab")} data-section-link={home ? "lab" : undefined}>
-            <span>The homelab</span><small>Live vitals</small>
+            <span>Homelab</span><small>Live status</small>
           </a>
         </div>
         <div class="directory-group">
-          <p>Other corners</p>
+          <p>Elsewhere</p>
           <a href="/musings/" aria-current={musingsCurrent ? "page" : undefined}>
             <span>Musings</span><small>Research archive ↗</small>
           </a>
           <a href="/birds/" aria-current={birdsCurrent ? "page" : undefined}>
-            <span>Listening Orrery</span><small>Live birdsong ↗</small>
+            <span>Bird detections</span><small>Live BirdNET data ↗</small>
           </a>
           <a href="https://abagade.com/">
             <span>Long-form writing</span><small>abagade.com ↗</small>
@@ -70,7 +70,7 @@ const sectionHref = (section: string) => home ? `#${section}` : `/#${section}`;
             <span>Instagram</span><small>Builds &amp; bike hacks ↗</small>
           </a>
           <a href="mailto:admin@abhishekdoesstuff.com">
-            <span>Say hello</span><small>Send a note ↗</small>
+            <span>Email</span><small>Contact me ↗</small>
           </a>
         </div>
       </nav>
